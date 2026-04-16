@@ -64,3 +64,5 @@ npm install
 npm run dev
 ```
 - 访问前台链接：http://localhost:5173
+- 登录账号:admin
+- 登录密码:123456
